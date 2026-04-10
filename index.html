@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>台灣北部知名大學介紹</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Noto Sans TC', sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+    color: #333;
+}
+
+/* header */
+header {
+    background: rgba(37, 99, 235, 0.95);
+    color: white;
+    padding: 25px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 900;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* hero */
+.hero {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 25px;
+    background: linear-gradient(135deg, #4f9cf9, #2563eb);
+    color: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* main */
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+/* card */
+.school {
+    display: flex;
+    background: rgba(255,255,255,0.75);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    margin: 25px 0;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.school:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* image */
+.school img {
+    width: 200px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-right: 20px;
+}
+
+/* text */
+.school h3 {
+    margin: 0;
+    font-size: 20px;
+    color: #1e3a8a;
+}
+
+.school p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* buttons */
+.links a {
+    display: inline-block;
+    margin-top: 10px;
+    margin-right: 10px;
+    padding: 8px 14px;
+    border-radius: 12px;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.links a:first-child {
+    background: #2563eb;
+    color: white;
+}
+
+.links a:first-child:hover {
+    background: #1d4ed8;
+}
+
+.links a:last-child {
+    border: 2px solid #2563eb;
+    color: #2563eb;
+}
+
+.links a:last-child:hover {
+    background: #2563eb;
+    color: white;
+}
+
+/* about */
+.about {
+    background: rgba(255,255,255,0.8);
+    padding: 25px;
+    border-radius: 20px;
+    margin: 40px 0;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* footer */
+footer {
+    text-align: center;
+    margin: 40px;
+    color: #666;
+    font-size: 13px;
+}
+
+/* RWD */
+@media (max-width: 768px) {
+    .school {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .school img {
+        width: 100%;
+        height: 180px;
+        margin: 0 0 15px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>台灣北部知名大學介紹</h1>
+    <nav>
+        <a href="#schools">學校列表</a>
+        <a href="#about">關於</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>北部代表性大學一覽</h2>
+    <p>本網站整理台灣北部五所知名大學，包含學校特色介紹、校園照片與官方網站連結，方便快速了解各校資訊。</p>
+</section>
+
+<main id="schools">
+
+<!-- 台大 -->
+<div class="school">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/NTU_Main_Gate.jpg">
+    <div>
+        <h3>國立台灣大學</h3>
+        <p>台灣最具代表性的頂尖大學，學術資源豐富，校園廣大且歷史悠久。</p>
+        <div class="links">
+            <a href="https://www.ntu.edu.tw" target="_blank">官方網站</a>
+            <a href="https://www.google.com/search?q=台灣大學" target="_blank">更多資訊</a>
+        </div>
+    </div>
+</div>
+
+<!-- 政大 -->
+<div class="school">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/NCCU.jpg">
+    <div>
+        <h3>國立政治大學</h3>
+        <p>以人文社會科學著名，校園環境優美，被稱為「台北山城大學」。</p>
+        <div class="links">
+            <a href="https://www.nccu.edu.tw" target="_blank">官方網站</a>
+            <a href="https://www.google.com/search?q=政治大學" target="_blank">更多資訊</a>
+        </div>
+    </div>
+</div>
+
+<!-- 清大 -->
+<div class="school">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/NTHU.jpg">
+    <div>
+        <h3>國立清華大學</h3>
+        <p>理工領域頂尖學府，研究與科技創新能力強。</p>
+        <div class="links">
+            <a href="https://www.nthu.edu.tw" target="_blank">官方網站</a>
+            <a href="https://www.google.com/search?q=清華大學" target="_blank">更多資訊</a>
+        </div>
+    </div>
+</div>
+
+<!-- 陽明交大 -->
+<div class="school">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/NYCU.jpg">
+    <div>
+        <h3>國立陽明交通大學</h3>
+        <p>由陽明與交通大學合併而成，在科技與醫學領域表現優異。</p>
+        <div class="links">
+            <a href="https://www.nycu.edu.tw" target="_blank">官方網站</a>
+            <a href="https://www.google.com/search?q=陽明交通大學" target="_blank">更多資訊</a>
+        </div>
+    </div>
+</div>
+
+<!-- 輔大 -->
+<div class="school">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/FJU.jpg">
+    <div>
+        <h3>輔仁大學</h3>
+        <p>知名私立大學，以外語、商學、人文領域著名。</p>
+        <div class="links">
+            <a href="https://www.fju.edu.tw" target="_blank">官方網站</a>
+            <a href="https://www.google.com/search?q=輔仁大學" target="_blank">更多資訊</a>
+        </div>
+    </div>
+</div>
+
+</main>
+
+<section id="about" class="about">
+    <h3>關於本網站</h3>
+    <p>本網站為學習用途設計，用於介紹台灣北部五所代表性大學，資料僅供參考。</p>
+</section>
+
+<footer>
+    © 2026 北部大學介紹網站
+</footer>
+
+</body>
+</html>
